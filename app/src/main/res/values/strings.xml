@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Kotha</string>
+    <string name="accessibility_service_label">Kotha Screen Control</string>
+    <string name="accessibility_service_description">Allows Kotha Voice Assistant to scroll up or down, go back, go home, and open notifications when you ask.</string>
+
+    <string name="header_subtitle_ready">Ready to listen</string>
+    <string name="header_subtitle_listening">Listening…</string>
+    <string name="header_subtitle_thinking">Thinking…</string>
+    <string name="header_subtitle_speaking">Speaking…</string>
+
+    <string name="lang_en">EN</string>
+    <string name="lang_bn">BN</string>
+    <string name="a11y_on">Control ON</string>
+    <string name="a11y_off">Enable Control</string>
+
+    <string name="cd_mic_button">Tap to speak</string>
+    <string name="cd_send_button">Send command</string>
+    <string name="cd_stop_tts">Stop speaking</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_accessibility_chip">Open accessibility settings</string>
+    <string name="cd_language_toggle">Switch voice recognition language</string>
+    <string name="cd_assistant_avatar">Assistant</string>
+
+    <string name="hint_command_input">Type command in English or বাংলা…</string>
+    <string name="mic_hint_idle">Tap mic to speak</string>
+    <string name="mic_hint_listening">Listening — tap to stop</string>
+    <string name="mic_hint_no_speech">No speech engine found — use text box</string>
+
+    <string name="chip_flash_on">Flash on</string>
+    <string name="chip_flash_off">Flash off</string>
+    <string name="chip_battery">Battery koto</string>
+    <string name="chip_time">What time is it</string>
+    <string name="chip_date">What is the date</string>
+    <string name="chip_camera">Open Camera</string>
+    <string name="chip_scroll_down">Scroll down</string>
+    <string name="chip_notifications">Open notifications</string>
+
+    <string name="welcome_message">Hello! আমি কথা (Kotha) — আপনার বাংলা ও ইংরেজি ভয়েস অ্যাসিস্ট্যান্ট।\n\nTry saying:\n• \"Call 017...\" or \"Call Mom\"\n• \"Flash on\" / \"Flash off\"\n• \"Open WhatsApp\" / \"Open Camera\"\n• \"Scroll down\" / \"Go back\" / \"Go home\"\n• \"What time is it\" / \"Battery koto\"\n• Or ask me any question!</string>
+</resources>
